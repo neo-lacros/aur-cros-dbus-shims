@@ -20,7 +20,7 @@ depends=('dbus' 'systemd-libs')
 makedepends=('gcc' 'git' 'pkgconf')
 source=(
   'LICENSE'
-  'cros-dbus-shims::git+https://github.com/neo-lacros/cros-dbus-shims.git#tag=v${pkgver}'
+  "cros-dbus-shims::git+https://github.com/neo-lacros/cros-dbus-shims.git#tag=v${pkgver}"
 )
 sha256sums=('SKIP' 'SKIP')
 

@@ -11,7 +11,7 @@ pkgbase = cros-dbus-shims
 	depends = dbus
 	depends = systemd-libs
 	source = LICENSE
-	source = cros-dbus-shims::git+https://github.com/neo-lacros/cros-dbus-shims.git#tag=v${pkgver}
+	source = cros-dbus-shims::git+https://github.com/neo-lacros/cros-dbus-shims.git#tag=v0.1.0
 	sha256sums = SKIP
 	sha256sums = SKIP
 
