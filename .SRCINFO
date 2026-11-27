@@ -1,0 +1,44 @@
+pkgbase = cros-dbus-shims
+	pkgdesc = FreeDesktop to ChromeOS D-Bus bridge suite for Ash
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/neo-lacros/cros-dbus-shims
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = gcc
+	makedepends = git
+	makedepends = pkgconf
+	depends = dbus
+	depends = systemd-libs
+	source = LICENSE
+	source = cros-dbus-shims::git+https://github.com/neo-lacros/cros-dbus-shims.git#tag=v${pkgver}
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = cros-shim-pipewire-cras
+	pkgdesc = FreeDesktop PipeWire/WirePlumber to ChromeOS org.chromium.cras D-Bus shim
+	provides = cros-dbus-provider-audio
+
+pkgname = cros-shim-networkmanager
+	pkgdesc = FreeDesktop NetworkManager to ChromeOS Shill/Flimflam D-Bus shim
+	provides = cros-dbus-provider-network
+
+pkgname = cros-shim-upower
+	pkgdesc = FreeDesktop UPower/logind to ChromeOS org.chromium.PowerManager D-Bus shim
+	provides = cros-dbus-provider-power
+
+pkgname = cros-shim-logind
+	pkgdesc = FreeDesktop systemd-logind to ChromeOS org.chromium.SessionManager D-Bus shim
+	provides = cros-dbus-provider-session
+
+pkgname = cros-shim-udisks2
+	pkgdesc = FreeDesktop UDisks2 to ChromeOS org.chromium.CrosDisks D-Bus shim
+	provides = cros-dbus-provider-disks
+
+pkgname = cros-shim-timedate
+	pkgdesc = FreeDesktop systemd-timedated to ChromeOS org.torproject.tlsdate D-Bus shim
+	provides = cros-dbus-provider-timedate
+
+pkgname = cros-shim-spaced
+	pkgdesc = POSIX statvfs to ChromeOS org.chromium.Spaced D-Bus shim
+	provides = cros-dbus-provider-spaced
